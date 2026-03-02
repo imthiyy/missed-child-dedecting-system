@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <center>
+<head>
+    <title>CCTV Video List</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gov_style.css') }}">
+</head>
+<body>
+
+<div class="gov-header">
+    <img src="/static/ima/police.png">
+    <h1>CCTV Monitoring Center</h1>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Registered CCTV Cameras</h2>
+
+        <table width="100%" cellpadding="12" border="1">
+            <tr>
+                <th>Camera Name</th>
+                <th>Location</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+
+            {% for camera in cameras %}
+            <tr>
+                <td>{{ camera['camera_name'] }}</td>
+                <td>{{ camera['location'] }}</td>
+                <td>{{ camera['status'] }}</td>
+                <td>
+                    <a class="btn" href="/start_search/{{ camera['camera_id'] }}">
+                        Start Search
+                    </a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+
+    </div>
+
+</div>
+
+<div class="gov-footer">
+    Surveillance Operations | Tamil Nadu Police
+</div>
+
+</body>
+</html>
+    </center>

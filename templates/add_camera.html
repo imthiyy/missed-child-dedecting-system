@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <center>
+<head>
+    <title>Add CCTV Video</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gov_style.css') }}">
+</head>
+<body>
+
+<div class="gov-header">
+    <img src="/static/ima/tamilnadu.png">
+    <h1>CCTV Video Upload</h1>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Camera Information</h2>
+
+        <form method="post" enctype="multipart/form-data">
+
+            <label>Camera Name</label>
+            <input type="text" name="camera_name" required>
+
+            <label>Camera Location</label>
+            <input type="text" name="location" required>
+
+            <label>Upload CCTV Video</label>
+            <input type="file" name="video" required>
+
+            <button type="submit">Upload Video</button>
+
+        </form>
+    </div>
+
+</div>
+
+<div class="gov-footer">
+    CCTV Evidence Upload | Authorized Personnel Only
+</div>
+
+</body>
+</html>
+    </center>

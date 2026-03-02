@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gov_style.css') }}">
+</head>
+<body>
+
+<div class="gov-header">
+    <h1>Search Status – Missing Child Detection</h1>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>{{ message }}</h2>
+
+        {% if snapshot %}
+            <p>Possible match snapshot:</p>
+            <img src="/{{ snapshot }}" width="300">
+        {% endif %}
+
+        <br><br>
+        <a class="btn" href="/user">Back to Dashboard</a>
+    </div>
+</div>
+
+</body>
+</html>

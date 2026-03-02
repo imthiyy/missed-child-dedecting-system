@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f2f4f7;
+    color: #222;
+}
+
+/* Header */
+.gov-header {
+    background: #0a2a66;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.gov-header img {
+    height: 60px;
+}
+
+.gov-header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Footer */
+.gov-footer {
+    background: #0a2a66;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Center layout */
+.center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 120px);
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 30px;
+    width: 420px;
+    border-radius: 6px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button */
+button, .btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #0a2a66;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #103b8a;
+}
+
+/* Dashboard */
+.container {
+    padding: 30px 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.tile {
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.tile a {
+    text-decoration: none;
+    color: #0a2a66;
+    font-weight: bold;
+}
+
+/* Awareness */
+.awareness {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.awareness img {
+    width: 300px;
+    border-radius: 6px;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 16px;
+    color: #444;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <center>
+<head>
+    <title>Register Missing Child</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gov_style.css') }}">
+</head>
+<body>
+    {% if success %}
+<script>
+    alert("Child registered successfully!");
+</script>
+{% endif %}
+
+<div class="gov-header">
+    <img src="/static/ima/police.png">
+    <h1>Missing Child Registration</h1>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Child Details</h2>
+
+        <form method="post" enctype="multipart/form-data">
+
+            <label>Child Name</label>
+            <input type="text" name="name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" required>
+
+            <label>Gender</label>
+            <input type="text" name="gender" required>
+
+            <label>Last Seen Location</label>
+            <input type="text" name="last_seen" required>
+
+            <label>Upload Child Photograph</label>
+            <input type="file" name="photo" required>
+
+            <button type="submit">Register Child</button>
+
+        </form>
+    </div>
+
+</div>
+
+<div class="gov-footer">
+    Tamil Nadu Police | Child Protection Wing
+</div>
+
+</body>
+</html>
+    </center>

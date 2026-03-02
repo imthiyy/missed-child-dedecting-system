@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <center>
+    <title>Alert Dashboard</title>
+    <link rel="stylesheet" href="/static/css/gov_style.css">
+</head>
+<body>
+
+<div class="gov-header">
+    <img src="/static/ima/police.png">
+    <h1>Alert Monitoring Center</h1>
+</div>
+
+<div class="container">
+    <table width="100%" cellpadding="12" border="1">
+        <tr>
+            <th>Alert ID</th>
+            <th>Child ID</th>
+            <th>Camera</th>
+            <th>Location</th>
+            <th>Time</th>
+            <th>Snapshot</th>
+            <th>Action</th>
+        </tr>
+        {% for alert in alerts %}
+        <tr>
+            <td>{{ alert['alert_id'] }}</td>
+            <td>{{ alert['child_id'] }}</td>
+            <td>{{ alert['camera_name'] }}</td>
+            <td>{{ alert['location'] }}</td>
+            <td>{{ alert['time'] }}</td>
+            <td><img src="/{{ alert['snapshot_path'] }}" width="120"></td>
+            <td>
+                <a class="btn" href="/mark_found/{{ alert['child_id'] }}/{{ alert['alert_id'] }}">
+                    Mark as FOUND
+                </a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+<div class="gov-footer">
+    Alert Data – Authorized Police Use Only
+</div>
+
+</body>
+</html>
+    </center>
